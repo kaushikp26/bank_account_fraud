@@ -1,0 +1,14 @@
+# Data/Raw
+raw/
+!Base.csv
+
+# notebooks [ipynb is temporary]
+mlflow.db
+00_experimentation.ipynb
+
+# ML Runs
+mlruns/
+
+# src [temporary]
+src/
+
