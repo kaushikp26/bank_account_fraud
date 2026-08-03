@@ -6,7 +6,7 @@
 2. See if PostgreSQL can be used here.
 
 # Git
-1. How to deal with large files?
+1. ~~How to deal with large files?~~ Solution: git lfs
 2. How to establish DVC setup
 
 # Currently
